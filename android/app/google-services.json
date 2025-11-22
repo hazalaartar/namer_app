@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "563370146468",
+    "project_id": "namer-app-2ea88",
+    "storage_bucket": "namer-app-2ea88.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:563370146468:android:4fef43c45c500669b88431",
+        "android_client_info": {
+          "package_name": "com.example.namer_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBJouv4ySZiehnQtNTDmrYqBOhnz-_nyE8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
